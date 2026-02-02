@@ -1,0 +1,1717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.10.11 on win32)" generated="2026-02-02T10:25:25.902778" rpa="false" schemaversion="5">
+<suite id="s1" name="APITesting" source="C:\Users\Ganesh.Telore\PycharmProjects\APITesting\TestCases\APITesting.robot">
+<test id="s1-t1" name="Test For GET Method Data" line="15">
+<kw name="Getting Data From GET Method" owner="resources">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T10:25:26.277649" level="INFO">${url} = https://jsonplaceholder.typicode.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T10:25:26.277649" elapsed="0.000000"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:26.277649" level="INFO">Creating Session using : alias=sess, url=https://jsonplaceholder.typicode.com/, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>sess</arg>
+<arg>${url}</arg>
+<arg>verify=true</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-02T10:25:26.277649" elapsed="0.000000"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:27.244572" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/todos/?query=1 
+ path_url=/todos/?query=1 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-02-02T10:25:27.244572" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/todos/?query=1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 02 Feb 2026 04:55:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '4005', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'Content-Encoding': 'gzip', 'etag': 'W/"5ef7-4Ad6/n39KWY9q6Ykm/ULNQ2F5IM"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=JUeqBMIbDLqYIsYSYjSLmrNyteFdpGPs7%2BxkvjgcY64%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1770008126"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=JUeqBMIbDLqYIsYSYjSLmrNyteFdpGPs7%2BxkvjgcY64%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1770008126"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '998', 'x-ratelimit-reset': '1770008161', 'Accept-Ranges': 'bytes', 'cf-cache-status': 'MISS', 'CF-RAY': '9c7718a178b4ef71-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body=[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "quis ut nam facilis et officia qui",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "fugiat veniam minus",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 4,
+    "title": "et porro tempora",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 5,
+    "title": "laboriosam mollitia et enim quasi adipisci quia provident illum",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 6,
+    "title": "qui ullam ratione quibusdam voluptatem quia omnis",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 7,
+    "title": "illo expedita consequatur quia in",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 8,
+    "title": "quo adipisci enim quam ut ab",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 9,
+    "title": "molestiae perspiciatis ipsa",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 10,
+    "title": "illo est ratione doloremque quia maiores aut",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 11,
+    "title": "vero rerum temporibus dolor",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 12,
+    "title": "ipsa repellendus fugit nisi",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 13,
+    "title": "et doloremque nulla",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 14,
+    "title": "repellendus sunt dolores architecto voluptatum",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 15,
+    "title": "ab voluptatum amet voluptas",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 16,
+    "title": "accusamus eos facilis sint et aut voluptatem",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 17,
+    "title": "quo laboriosam deleniti aut qui",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 18,
+    "title": "dolorum est consequatur ea mollitia in culpa",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 19,
+    "title": "molestiae ipsa aut voluptatibus pariatur dolor nihil",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 20,
+    "title": "ullam nobis libero sapiente ad optio sint",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 21,
+    "title": "suscipit repellat esse quibusdam voluptatem incidunt",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 22,
+    "title": "distinctio vitae autem nihil ut molestias quo",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 23,
+    "title": "et itaque necessitatibus maxime molestiae qui quas velit",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 24,
+    "title": "adipisci non ad dicta qui amet quaerat doloribus ea",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 25,
+    "title": "voluptas quo tenetur perspiciatis explicabo natus",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 26,
+    "title": "aliquam aut quasi",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 27,
+    "title": "veritatis pariatur delectus",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 28,
+    "title": "nesciunt totam sit blanditiis sit",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 29,
+    "title": "laborum aut in quam",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 30,
+    "title": "nemo perspiciatis repellat ut dolor libero commodi blanditiis omnis",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 31,
+    "title": "repudiandae totam in est sint facere fuga",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 32,
+    "title": "earum doloribus ea doloremque quis",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 33,
+    "title": "sint sit aut vero",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 34,
+    "title": "porro aut necessitatibus eaque distinctio",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 35,
+    "title": "repellendus veritatis molestias dicta incidunt",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 36,
+    "title": "excepturi deleniti adipisci voluptatem et neque optio illum ad",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 37,
+    "title": "sunt cum tempora",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 38,
+    "title": "totam quia non",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 39,
+    "title": "doloremque quibusdam asperiores libero corrupti illum qui omnis",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 40,
+    "title": "totam atque quo nesciunt",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 41,
+    "title": "aliquid amet impedit consequatur aspernatur placeat eaque fugiat suscipit",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 42,
+    "title": "rerum perferendis error quia ut eveniet",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 43,
+    "title": "tempore ut sint quis recusandae",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 44,
+    "title": "cum debitis quis accusamus doloremque ipsa natus sapiente omnis",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 45,
+    "title": "velit soluta adipisci molestias reiciendis harum",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 46,
+    "title": "vel voluptatem repellat nihil placeat corporis",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 47,
+    "title": "nam qui rerum fugiat accusamus",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 48,
+    "title": "sit reprehenderit omnis quia",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 49,
+    "title": "ut necessitatibus aut maiores debitis officia blanditiis velit et",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 50,
+    "title": "cupiditate necessitatibus ullam aut quis dolor voluptate",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 51,
+    "title": "distinctio exercitationem ab doloribus",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 52,
+    "title": "nesciunt dolorum quis recusandae ad pariatur ratione",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 53,
+    "title": "qui labore est occaecati recusandae aliquid quam",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 54,
+    "title": "quis et est ut voluptate quam dolor",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 55,
+    "title": "voluptatum omnis minima qui occaecati provident nulla voluptatem ratione",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 56,
+    "title": "deleniti ea temporibus enim",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 57,
+    "title": "pariatur et magnam ea doloribus similique voluptatem rerum quia",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 58,
+    "title": "est dicta totam qui explicabo doloribus qui dignissimos",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 59,
+    "title": "perspiciatis velit id laborum placeat iusto et aliquam odio",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 60,
+    "title": "et sequi qui architecto ut adipisci",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 61,
+    "title": "odit optio omnis qui sunt",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 62,
+    "title": "et placeat et tempore aspernatur sint numquam",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 63,
+    "title": "doloremque aut dolores quidem fuga qui nulla",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 64,
+    "title": "voluptas consequatur qui ut quia magnam nemo esse",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 65,
+    "title": "fugiat pariatur ratione ut asperiores necessitatibus magni",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 66,
+    "title": "rerum eum molestias autem voluptatum sit optio",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 67,
+    "title": "quia voluptatibus voluptatem quos similique maiores repellat",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 68,
+    "title": "aut id perspiciatis voluptatem iusto",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 69,
+    "title": "doloribus sint dolorum ab adipisci itaque dignissimos aliquam suscipit",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 70,
+    "title": "ut sequi accusantium et mollitia delectus sunt",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 71,
+    "title": "aut velit saepe ullam",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 72,
+    "title": "praesentium facilis facere quis harum voluptatibus voluptatem eum",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 73,
+    "title": "sint amet quia totam corporis qui exercitationem commodi",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 74,
+    "title": "expedita tempore nobis eveniet laborum maiores",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 75,
+    "title": "occaecati adipisci est possimus totam",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 76,
+    "title": "sequi dolorem sed",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 77,
+    "title": "maiores aut nesciunt delectus exercitationem vel assumenda eligendi at",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 78,
+    "title": "reiciendis est magnam amet nemo iste recusandae impedit quaerat",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 79,
+    "title": "eum ipsa maxime ut",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 80,
+    "title": "tempore molestias dolores rerum sequi voluptates ipsum consequatur",
+    "completed": true
+  },
+  {
+    "userId": 5,
+    "id": 81,
+    "title": "suscipit qui totam",
+    "completed": true
+  },
+  {
+    "userId": 5,
+    "id": 82,
+    "title": "voluptates eum voluptas et dicta",
+    "completed": false
+  },
+  {
+    "userId": 5,
+    "id": 83,
+    "title": "quidem at rerum q... (set the log level to DEBUG or TRACE to see the full content) 
+ </msg>
+<msg time="2026-02-02T10:25:27.245567" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>sess</arg>
+<arg>${endpoint}</arg>
+<arg>params=query=1</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-02T10:25:26.277649" elapsed="0.967918"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>200</arg>
+<arg>${resp}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.246483" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.249589" level="INFO">${data} = [{'userId': 1, 'id': 1, 'title': 'delectus aut autem', 'completed': False}, {'userId': 1, 'id': 2, 'title': 'quis ut nam facilis et officia qui', 'completed': False}, {'userId': 1, 'id': 3, 'title': '...</msg>
+<var>${data}</var>
+<arg>${resp.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.247567" elapsed="0.002022"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.249589" elapsed="0.005887"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>All data =&gt; ${data[0]}[userId]</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.255476" elapsed="0.001001"/>
+</kw>
+<kw name="Status Code Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.257480" level="INFO">${status_code} = 200</msg>
+<var>${status_code}</var>
+<arg>${response.status_code}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.257480" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_code}</arg>
+<arg>${code}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.258480" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>200</arg>
+<status status="PASS" start="2026-02-02T10:25:27.256477" elapsed="0.002003"/>
+</kw>
+<kw name="Data Should Contain Value" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.259483" level="INFO">${data} = [
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "quis ut nam facilis et officia qui",
+    "completed":...</msg>
+<var>${data}</var>
+<arg>${response.content}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.259483" elapsed="0.000000"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${data}</arg>
+<arg>${value}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.259483" elapsed="0.000999"/>
+</kw>
+<arg>${resp}</arg>
+<arg>delectus aut autem</arg>
+<status status="PASS" start="2026-02-02T10:25:27.258480" elapsed="0.002002"/>
+</kw>
+<kw name="Content Type Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.261480" level="INFO">${headers} = {'Date': 'Mon, 02 Feb 2026 04:55:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '4005', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Co...</msg>
+<var>${headers}</var>
+<arg>${response.headers}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.260482" elapsed="0.000998"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${headers}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.261480" elapsed="0.000000"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-02-02T10:25:27.262476" level="INFO">${key} = application/json; charset=utf-8</msg>
+<var>${key}</var>
+<arg>${headers}</arg>
+<arg>Content-Type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.262476" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${key}</arg>
+<arg>${value}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.262476" elapsed="0.001001"/>
+</kw>
+<arg>${resp}</arg>
+<arg>application/json; charset=utf-8</arg>
+<status status="PASS" start="2026-02-02T10:25:27.260482" elapsed="0.002995"/>
+</kw>
+<arg>${endpoint}</arg>
+<arg>${para}</arg>
+<status status="PASS" start="2026-02-02T10:25:26.277649" elapsed="0.985828"/>
+</kw>
+<kw name="Getting Data From GET Method" owner="resources">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T10:25:27.264479" level="INFO">${url} = https://jsonplaceholder.typicode.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T10:25:27.263477" elapsed="0.001002"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:27.264479" level="INFO">Creating Session using : alias=sess, url=https://jsonplaceholder.typicode.com/, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>sess</arg>
+<arg>${url}</arg>
+<arg>verify=true</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-02T10:25:27.264479" elapsed="0.000000"/>
+</kw>
+<kw name="GET On Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:27.539405" level="INFO">GET Request : url=https://jsonplaceholder.typicode.com/todos/?query=1 
+ path_url=/todos/?query=1 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
+ body=None 
+ </msg>
+<msg time="2026-02-02T10:25:27.539405" level="INFO">GET Response : url=https://jsonplaceholder.typicode.com/todos/?query=1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 02 Feb 2026 04:55:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '4005', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'max-age=43200', 'Content-Encoding': 'gzip', 'etag': 'W/"5ef7-4Ad6/n39KWY9q6Ykm/ULNQ2F5IM"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=JUeqBMIbDLqYIsYSYjSLmrNyteFdpGPs7%2BxkvjgcY64%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1770008126"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=JUeqBMIbDLqYIsYSYjSLmrNyteFdpGPs7%2BxkvjgcY64%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1770008126"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '998', 'x-ratelimit-reset': '1770008161', 'Age': '0', 'Accept-Ranges': 'bytes', 'cf-cache-status': 'HIT', 'CF-RAY': '9c7718a76f5289b9-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body=[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "quis ut nam facilis et officia qui",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "fugiat veniam minus",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 4,
+    "title": "et porro tempora",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 5,
+    "title": "laboriosam mollitia et enim quasi adipisci quia provident illum",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 6,
+    "title": "qui ullam ratione quibusdam voluptatem quia omnis",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 7,
+    "title": "illo expedita consequatur quia in",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 8,
+    "title": "quo adipisci enim quam ut ab",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 9,
+    "title": "molestiae perspiciatis ipsa",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 10,
+    "title": "illo est ratione doloremque quia maiores aut",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 11,
+    "title": "vero rerum temporibus dolor",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 12,
+    "title": "ipsa repellendus fugit nisi",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 13,
+    "title": "et doloremque nulla",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 14,
+    "title": "repellendus sunt dolores architecto voluptatum",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 15,
+    "title": "ab voluptatum amet voluptas",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 16,
+    "title": "accusamus eos facilis sint et aut voluptatem",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 17,
+    "title": "quo laboriosam deleniti aut qui",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 18,
+    "title": "dolorum est consequatur ea mollitia in culpa",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 19,
+    "title": "molestiae ipsa aut voluptatibus pariatur dolor nihil",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 20,
+    "title": "ullam nobis libero sapiente ad optio sint",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 21,
+    "title": "suscipit repellat esse quibusdam voluptatem incidunt",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 22,
+    "title": "distinctio vitae autem nihil ut molestias quo",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 23,
+    "title": "et itaque necessitatibus maxime molestiae qui quas velit",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 24,
+    "title": "adipisci non ad dicta qui amet quaerat doloribus ea",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 25,
+    "title": "voluptas quo tenetur perspiciatis explicabo natus",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 26,
+    "title": "aliquam aut quasi",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 27,
+    "title": "veritatis pariatur delectus",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 28,
+    "title": "nesciunt totam sit blanditiis sit",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 29,
+    "title": "laborum aut in quam",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 30,
+    "title": "nemo perspiciatis repellat ut dolor libero commodi blanditiis omnis",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 31,
+    "title": "repudiandae totam in est sint facere fuga",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 32,
+    "title": "earum doloribus ea doloremque quis",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 33,
+    "title": "sint sit aut vero",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 34,
+    "title": "porro aut necessitatibus eaque distinctio",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 35,
+    "title": "repellendus veritatis molestias dicta incidunt",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 36,
+    "title": "excepturi deleniti adipisci voluptatem et neque optio illum ad",
+    "completed": true
+  },
+  {
+    "userId": 2,
+    "id": 37,
+    "title": "sunt cum tempora",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 38,
+    "title": "totam quia non",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 39,
+    "title": "doloremque quibusdam asperiores libero corrupti illum qui omnis",
+    "completed": false
+  },
+  {
+    "userId": 2,
+    "id": 40,
+    "title": "totam atque quo nesciunt",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 41,
+    "title": "aliquid amet impedit consequatur aspernatur placeat eaque fugiat suscipit",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 42,
+    "title": "rerum perferendis error quia ut eveniet",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 43,
+    "title": "tempore ut sint quis recusandae",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 44,
+    "title": "cum debitis quis accusamus doloremque ipsa natus sapiente omnis",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 45,
+    "title": "velit soluta adipisci molestias reiciendis harum",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 46,
+    "title": "vel voluptatem repellat nihil placeat corporis",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 47,
+    "title": "nam qui rerum fugiat accusamus",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 48,
+    "title": "sit reprehenderit omnis quia",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 49,
+    "title": "ut necessitatibus aut maiores debitis officia blanditiis velit et",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 50,
+    "title": "cupiditate necessitatibus ullam aut quis dolor voluptate",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 51,
+    "title": "distinctio exercitationem ab doloribus",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 52,
+    "title": "nesciunt dolorum quis recusandae ad pariatur ratione",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 53,
+    "title": "qui labore est occaecati recusandae aliquid quam",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 54,
+    "title": "quis et est ut voluptate quam dolor",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 55,
+    "title": "voluptatum omnis minima qui occaecati provident nulla voluptatem ratione",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 56,
+    "title": "deleniti ea temporibus enim",
+    "completed": true
+  },
+  {
+    "userId": 3,
+    "id": 57,
+    "title": "pariatur et magnam ea doloribus similique voluptatem rerum quia",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 58,
+    "title": "est dicta totam qui explicabo doloribus qui dignissimos",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 59,
+    "title": "perspiciatis velit id laborum placeat iusto et aliquam odio",
+    "completed": false
+  },
+  {
+    "userId": 3,
+    "id": 60,
+    "title": "et sequi qui architecto ut adipisci",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 61,
+    "title": "odit optio omnis qui sunt",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 62,
+    "title": "et placeat et tempore aspernatur sint numquam",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 63,
+    "title": "doloremque aut dolores quidem fuga qui nulla",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 64,
+    "title": "voluptas consequatur qui ut quia magnam nemo esse",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 65,
+    "title": "fugiat pariatur ratione ut asperiores necessitatibus magni",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 66,
+    "title": "rerum eum molestias autem voluptatum sit optio",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 67,
+    "title": "quia voluptatibus voluptatem quos similique maiores repellat",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 68,
+    "title": "aut id perspiciatis voluptatem iusto",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 69,
+    "title": "doloribus sint dolorum ab adipisci itaque dignissimos aliquam suscipit",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 70,
+    "title": "ut sequi accusantium et mollitia delectus sunt",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 71,
+    "title": "aut velit saepe ullam",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 72,
+    "title": "praesentium facilis facere quis harum voluptatibus voluptatem eum",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 73,
+    "title": "sint amet quia totam corporis qui exercitationem commodi",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 74,
+    "title": "expedita tempore nobis eveniet laborum maiores",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 75,
+    "title": "occaecati adipisci est possimus totam",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 76,
+    "title": "sequi dolorem sed",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 77,
+    "title": "maiores aut nesciunt delectus exercitationem vel assumenda eligendi at",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 78,
+    "title": "reiciendis est magnam amet nemo iste recusandae impedit quaerat",
+    "completed": false
+  },
+  {
+    "userId": 4,
+    "id": 79,
+    "title": "eum ipsa maxime ut",
+    "completed": true
+  },
+  {
+    "userId": 4,
+    "id": 80,
+    "title": "tempore molestias dolores rerum sequi voluptates ipsum consequatur",
+    "completed": true
+  },
+  {
+    "userId": 5,
+    "id": 81,
+    "title": "suscipit qui totam",
+    "completed": true
+  },
+  {
+    "userId": 5,
+    "id": 82,
+    "title": "voluptates eum voluptas et dicta",
+    "completed": false
+  },
+  {
+    "userId": 5,
+    "id": 83,
+    "title": "quidem at rerum q... (set the log level to DEBUG or TRACE to see the full content) 
+ </msg>
+<msg time="2026-02-02T10:25:27.541422" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>sess</arg>
+<arg>${endpoint}</arg>
+<arg>params=query=1</arg>
+<doc>Sends a GET request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.264479" elapsed="0.276943"/>
+</kw>
+<kw name="Status Should Be" owner="RequestsLibrary">
+<arg>200</arg>
+<arg>${resp}</arg>
+<doc>Fails if response status code is different than the expected.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.541422" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.545454" level="INFO">${data} = [{'userId': 1, 'id': 1, 'title': 'delectus aut autem', 'completed': False}, {'userId': 1, 'id': 2, 'title': 'quis ut nam facilis et officia qui', 'completed': False}, {'userId': 1, 'id': 3, 'title': '...</msg>
+<var>${data}</var>
+<arg>${resp.json()}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.541422" elapsed="0.004032"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.545454" elapsed="0.004222"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>All data =&gt; ${data[0]}[userId]</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.549676" elapsed="0.000000"/>
+</kw>
+<kw name="Status Code Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.549676" level="INFO">${status_code} = 200</msg>
+<var>${status_code}</var>
+<arg>${response.status_code}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.549676" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_code}</arg>
+<arg>${code}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.549676" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>200</arg>
+<status status="PASS" start="2026-02-02T10:25:27.549676" elapsed="0.000000"/>
+</kw>
+<kw name="Data Should Contain Value" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.554542" level="INFO">${data} = [
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "delectus aut autem",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "quis ut nam facilis et officia qui",
+    "completed":...</msg>
+<var>${data}</var>
+<arg>${response.content}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.549676" elapsed="0.004866"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${data}</arg>
+<arg>${value}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.554542" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>delectus aut autem</arg>
+<status status="PASS" start="2026-02-02T10:25:27.549676" elapsed="0.004866"/>
+</kw>
+<kw name="Content Type Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.556548" level="INFO">${headers} = {'Date': 'Mon, 02 Feb 2026 04:55:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '4005', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Co...</msg>
+<var>${headers}</var>
+<arg>${response.headers}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.554542" elapsed="0.002006"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${headers}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.556548" elapsed="0.000000"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-02-02T10:25:27.556548" level="INFO">${key} = application/json; charset=utf-8</msg>
+<var>${key}</var>
+<arg>${headers}</arg>
+<arg>Content-Type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.556548" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${key}</arg>
+<arg>${value}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.556548" elapsed="0.002010"/>
+</kw>
+<arg>${resp}</arg>
+<arg>application/json; charset=utf-8</arg>
+<status status="PASS" start="2026-02-02T10:25:27.554542" elapsed="0.004016"/>
+</kw>
+<arg>${endpoint}</arg>
+<arg>2</arg>
+<status status="PASS" start="2026-02-02T10:25:27.263477" elapsed="0.295081"/>
+</kw>
+<status status="PASS" start="2026-02-02T10:25:26.277649" elapsed="1.280909"/>
+</test>
+<test id="s1-t2" name="Test For POST Method" line="19">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.558558" level="INFO">${body} = {'title': 'ganesh', 'body': 'I Am GT', 'userId': '1'}</msg>
+<var>${body}</var>
+<arg>title=ganesh</arg>
+<arg>body=I Am GT</arg>
+<arg>userId=1</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.000000"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.558558" level="INFO">${header} = {'Content-Type': 'application/json; charset=UTF-8'}</msg>
+<var>${header}</var>
+<arg>Content-Type=application/json; charset=UTF-8</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.000000"/>
+</kw>
+<kw name="Sending Data From POST Method" owner="resources">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T10:25:27.558558" level="INFO">${url} = https://jsonplaceholder.typicode.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.000000"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:27.558558" level="INFO">Creating Session using : alias=mysession, url=https://jsonplaceholder.typicode.com/, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>mysession</arg>
+<arg>${url}</arg>
+<arg>verify=true</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.000000"/>
+</kw>
+<kw name="POST On Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:27.964515" level="INFO">POST Request : url=https://jsonplaceholder.typicode.com/posts/ 
+ path_url=/posts/ 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json; charset=UTF-8', 'Content-Length': '53'} 
+ body=b'{"title": "ganesh", "body": "I Am GT", "userId": "1"}' 
+ </msg>
+<msg time="2026-02-02T10:25:27.964515" level="INFO">POST Response : url=https://jsonplaceholder.typicode.com/posts/ 
+ status=201, reason=Created 
+ headers={'Date': 'Mon, 02 Feb 2026 04:55:27 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '74', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'access-control-expose-headers': 'Location', 'Cache-Control': 'no-cache', 'etag': 'W/"4a-/qmOuM1m3WTbgmfAt84SZaO64Co"', 'expires': '-1', 'location': 'https://jsonplaceholder.typicode.com/posts//101', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=JUeqBMIbDLqYIsYSYjSLmrNyteFdpGPs7%2BxkvjgcY64%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1770008126"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=JUeqBMIbDLqYIsYSYjSLmrNyteFdpGPs7%2BxkvjgcY64%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1770008126"', 'Server': 'cloudflare', 'vary': 'Origin, X-HTTP-Method-Override, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '997', 'x-ratelimit-reset': '1770008161', 'cf-cache-status': 'DYNAMIC', 'CF-RAY': '9c7718a8dc9670b5-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "title": "ganesh",
+  "body": "I Am GT",
+  "userId": "1",
+  "id": 101
+} 
+ </msg>
+<msg time="2026-02-02T10:25:27.964515" level="INFO">${resp} = &lt;Response [201]&gt;</msg>
+<var>${resp}</var>
+<arg>mysession</arg>
+<arg>${endpoint}</arg>
+<arg>json=${data}</arg>
+<arg>headers=${header}</arg>
+<doc>Sends a POST request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.405957"/>
+</kw>
+<kw name="Status Code Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.964515" level="INFO">${status_code} = 201</msg>
+<var>${status_code}</var>
+<arg>${response.status_code}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_code}</arg>
+<arg>${code}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>201</arg>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<kw name="Data Should Contain Value" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.964515" level="INFO">${data} = {
+  "title": "ganesh",
+  "body": "I Am GT",
+  "userId": "1",
+  "id": 101
+}</msg>
+<var>${data}</var>
+<arg>${response.content}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${data}</arg>
+<arg>${value}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>ganesh</arg>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${resp.content}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.000000"/>
+</kw>
+<kw name="Content Type Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.980259" level="INFO">${headers} = {'Date': 'Mon, 02 Feb 2026 04:55:27 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '74', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'access-con...</msg>
+<var>${headers}</var>
+<arg>${response.headers}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.980259" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${headers}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.980259" elapsed="0.000000"/>
+</kw>
+<kw name="Get From Dictionary" owner="Collections">
+<msg time="2026-02-02T10:25:27.982268" level="INFO">${key} = application/json; charset=utf-8</msg>
+<var>${key}</var>
+<arg>${headers}</arg>
+<arg>Content-Type</arg>
+<doc>Returns a value from the given ``dictionary`` based on the given ``key``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.980259" elapsed="0.002009"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${key}</arg>
+<arg>${value}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.982268" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>application/json; charset=utf-8</arg>
+<status status="PASS" start="2026-02-02T10:25:27.964515" elapsed="0.017753"/>
+</kw>
+<arg>/posts/</arg>
+<arg>${body}</arg>
+<arg>${header}</arg>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.423710"/>
+</kw>
+<status status="PASS" start="2026-02-02T10:25:27.558558" elapsed="0.423710"/>
+</test>
+<test id="s1-t3" name="Test For PUT Method" line="24">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.984277" level="INFO">${body} = {'title': 'ganeshtelore', 'body': 'I Am Ganesh Telore', 'userId': '101'}</msg>
+<var>${body}</var>
+<arg>title=ganeshtelore</arg>
+<arg>body=I Am Ganesh Telore</arg>
+<arg>userId=101</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.000000"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-02T10:25:27.984277" level="INFO">${header} = {'Content-Type': 'application/json; charset=UTF-8'}</msg>
+<var>${header}</var>
+<arg>Content-Type=application/json; charset=UTF-8</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.000000"/>
+</kw>
+<kw name="Sending PUT Request" owner="resources">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T10:25:27.984277" level="INFO">${url} = https://jsonplaceholder.typicode.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.000000"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:27.984277" level="INFO">Creating Session using : alias=mysession, url=https://jsonplaceholder.typicode.com/, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>mysession</arg>
+<arg>${url}</arg>
+<arg>verify=true</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.000000"/>
+</kw>
+<kw name="PUT On Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:28.474497" level="INFO">PUT Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json; charset=UTF-8', 'Content-Length': '72'} 
+ body=b'{"title": "ganeshtelore", "body": "I Am Ganesh Telore", "userId": "101"}' 
+ </msg>
+<msg time="2026-02-02T10:25:28.474497" level="INFO">PUT Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 02 Feb 2026 04:55:27 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'no-cache', 'etag': 'W/"5b-MBk+dFr6oWusPTv3b7eLrEL09BY"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=zZUt2brq7ouSsSqRP95IXn1B92lge4U%2BjEk8jV72yZg%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1770008127"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=zZUt2brq7ouSsSqRP95IXn1B92lge4U%2BjEk8jV72yZg%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1770008127"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '996', 'x-ratelimit-reset': '1770008161', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'CF-RAY': '9c7718ac0a10fddf-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "title": "ganeshtelore",
+  "body": "I Am Ganesh Telore",
+  "userId": "101",
+  "id": 1
+} 
+ </msg>
+<msg time="2026-02-02T10:25:28.483491" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>mysession</arg>
+<arg>${endpoint}</arg>
+<arg>json=${data}</arg>
+<arg>headers=${header}</arg>
+<doc>Sends a PUT request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.499214"/>
+</kw>
+<kw name="Status Code Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:28.483491" level="INFO">${status_code} = 200</msg>
+<var>${status_code}</var>
+<arg>${response.status_code}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_code}</arg>
+<arg>${code}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>200</arg>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<kw name="Data Should Contain Value" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:28.483491" level="INFO">${data} = {
+  "title": "ganeshtelore",
+  "body": "I Am Ganesh Telore",
+  "userId": "101",
+  "id": 1
+}</msg>
+<var>${data}</var>
+<arg>${response.content}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${data}</arg>
+<arg>${value}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>ganeshtelore</arg>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${resp.content}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<arg>/posts/1</arg>
+<arg>${body}</arg>
+<arg>${header}</arg>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.499214"/>
+</kw>
+<status status="PASS" start="2026-02-02T10:25:27.984277" elapsed="0.499214"/>
+</test>
+<test id="s1-t4" name="Test For PATCH Method" line="29">
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-02T10:25:28.483491" level="INFO">${body} = {'title': 'Ganesh Telore'}</msg>
+<var>${body}</var>
+<arg>title=Ganesh Telore</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<kw name="Create Dictionary" owner="BuiltIn">
+<msg time="2026-02-02T10:25:28.483491" level="INFO">${header} = {'Content-Type': 'application/json; charset=UTF-8'}</msg>
+<var>${header}</var>
+<arg>Content-Type=application/json; charset=UTF-8</arg>
+<doc>Creates and returns a dictionary based on the given ``items``.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.000000"/>
+</kw>
+<kw name="Sending PATCH Request" owner="resources">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T10:25:28.490654" level="INFO">${url} = https://jsonplaceholder.typicode.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T10:25:28.490654" elapsed="0.000000"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:28.490654" level="INFO">Creating Session using : alias=mysession, url=https://jsonplaceholder.typicode.com/, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>mysession</arg>
+<arg>${url}</arg>
+<arg>verify=true</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-02T10:25:28.490654" elapsed="0.000000"/>
+</kw>
+<kw name="PATCH On Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:28.954745" level="INFO">PATCH Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Type': 'application/json; charset=UTF-8', 'Content-Length': '26'} 
+ body=b'{"title": "Ganesh Telore"}' 
+ </msg>
+<msg time="2026-02-02T10:25:28.954745" level="INFO">PATCH Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 02 Feb 2026 04:55:28 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'no-cache', 'etag': 'W/"e7-2PLJFftL7gi+SR8sj11YvBMexfE"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=zZUt2brq7ouSsSqRP95IXn1B92lge4U%2BjEk8jV72yZg%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1770008127"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=zZUt2brq7ouSsSqRP95IXn1B92lge4U%2BjEk8jV72yZg%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1770008127"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '995', 'x-ratelimit-reset': '1770008161', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'CF-RAY': '9c7718af0c51cde6-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={
+  "userId": 1,
+  "id": 1,
+  "title": "Ganesh Telore",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto"
+} 
+ </msg>
+<msg time="2026-02-02T10:25:28.954745" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>mysession</arg>
+<arg>${endpoint}</arg>
+<arg>json=${data}</arg>
+<arg>headers=${header}</arg>
+<doc>Sends a PATCH request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.490654" elapsed="0.464091"/>
+</kw>
+<kw name="Status Code Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:28.954745" level="INFO">${status_code} = 200</msg>
+<var>${status_code}</var>
+<arg>${response.status_code}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_code}</arg>
+<arg>${code}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>200</arg>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<kw name="Data Should Contain Value" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:28.954745" level="INFO">${data} = {
+  "userId": 1,
+  "id": 1,
+  "title": "Ganesh Telore",
+  "body": "quia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem...</msg>
+<var>${data}</var>
+<arg>${response.content}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${data}</arg>
+<arg>${value}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>Ganesh Telore</arg>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${resp.content}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<arg>/posts/1</arg>
+<arg>${body}</arg>
+<arg>${header}</arg>
+<status status="PASS" start="2026-02-02T10:25:28.490654" elapsed="0.464091"/>
+</kw>
+<status status="PASS" start="2026-02-02T10:25:28.483491" elapsed="0.471254"/>
+</test>
+<test id="s1-t5" name="Test For DELETE Method" line="34">
+<kw name="Sending DELETE Request" owner="resources">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T10:25:28.954745" level="INFO">${url} = https://jsonplaceholder.typicode.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<kw name="Create Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:28.954745" level="INFO">Creating Session using : alias=mysession, url=https://jsonplaceholder.typicode.com/, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=True,                     debug=0 </msg>
+<arg>mysession</arg>
+<arg>${url}</arg>
+<arg>verify=true</arg>
+<doc>Create Session: create a HTTP session to a server</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.000000"/>
+</kw>
+<kw name="DELETE On Session" owner="RequestsLibrary">
+<msg time="2026-02-02T10:25:29.515751" level="INFO">DELETE Request : url=https://jsonplaceholder.typicode.com/posts/1 
+ path_url=/posts/1 
+ headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'} 
+ body=None 
+ </msg>
+<msg time="2026-02-02T10:25:29.515751" level="INFO">DELETE Response : url=https://jsonplaceholder.typicode.com/posts/1 
+ status=200, reason=OK 
+ headers={'Date': 'Mon, 02 Feb 2026 04:55:28 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-credentials': 'true', 'Cache-Control': 'no-cache', 'etag': 'W/"2-vyGp6PvFo4RvsFtPoIWeCReyIC8"', 'expires': '-1', 'nel': '{"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}', 'pragma': 'no-cache', 'report-to': '{"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=qnpR06AqVEQ1ZJECwLAVs3gW9VDVTJZREQd%2FF8wIkzo%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1770008128"}],"max_age":3600}', 'reporting-endpoints': 'heroku-nel="https://nel.heroku.com/reports?s=qnpR06AqVEQ1ZJECwLAVs3gW9VDVTJZREQd%2FF8wIkzo%3D&amp;sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&amp;ts=1770008128"', 'Server': 'cloudflare', 'vary': 'Origin, Accept-Encoding', 'via': '2.0 heroku-router', 'x-content-type-options': 'nosniff', 'x-powered-by': 'Express', 'x-ratelimit-limit': '1000', 'x-ratelimit-remaining': '994', 'x-ratelimit-reset': '1770008161', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'CF-RAY': '9c7718b25f7cec6e-SIN', 'alt-svc': 'h3=":443"; ma=86400'} 
+ body={} 
+ </msg>
+<msg time="2026-02-02T10:25:29.515751" level="INFO">${resp} = &lt;Response [200]&gt;</msg>
+<var>${resp}</var>
+<arg>mysession</arg>
+<arg>${endpoint}</arg>
+<doc>Sends a DELETE request on a previously created HTTP Session.</doc>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.561006"/>
+</kw>
+<kw name="Status Code Should Be" owner="resources">
+<kw name="Convert To String" owner="BuiltIn">
+<msg time="2026-02-02T10:25:29.515751" level="INFO">${status_code} = 200</msg>
+<var>${status_code}</var>
+<arg>${response.status_code}</arg>
+<doc>Converts the given item to a Unicode string.</doc>
+<status status="PASS" start="2026-02-02T10:25:29.515751" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${status_code}</arg>
+<arg>${code}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T10:25:29.515751" elapsed="0.000000"/>
+</kw>
+<arg>${resp}</arg>
+<arg>200</arg>
+<status status="PASS" start="2026-02-02T10:25:29.515751" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Empty" owner="BuiltIn">
+<msg time="2026-02-02T10:25:29.515751" level="INFO">Length is 0.</msg>
+<arg>${resp.json()}</arg>
+<doc>Verifies that the given item is empty.</doc>
+<status status="PASS" start="2026-02-02T10:25:29.515751" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${resp.content}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T10:25:29.515751" elapsed="0.000000"/>
+</kw>
+<arg>/posts/1</arg>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.561006"/>
+</kw>
+<status status="PASS" start="2026-02-02T10:25:28.954745" elapsed="0.574872"/>
+</test>
+<status status="PASS" start="2026-02-02T10:25:25.906791" elapsed="3.622826"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="APITesting" id="s1" pass="5" fail="0" skip="0">APITesting</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
